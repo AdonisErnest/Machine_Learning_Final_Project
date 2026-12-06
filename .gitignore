@@ -1,0 +1,4 @@
+.DS_Store
+.ipynb_checkpoints/
+data/baseline_results.json
+data/baseline_test_predictions.csv
